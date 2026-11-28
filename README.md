@@ -10,6 +10,7 @@ Pada tahap ini isinya baru kerangka proyek; belum ada kode aplikasi.
 | M. Hidayatullah | 240131050 | @Baterai | Anggota tim |
 | M. Ris Fadilah |  240131077 | @mrisfadilah-debug | Anggota tim |
 | Yuda Effendy |    240131125 | @ydaeffendy-code | Anggota tim |
+| Risnita Aulia Rahmah |    240131108 | @risnitarahmah | Anggota tim |
 ## Cara menjalankan
 Akan diisi pada Pertemuan 9.
 ## Aturan kerja tim
