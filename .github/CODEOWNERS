@@ -1,0 +1,11 @@
+# CODEOWNERS - pemilik kode antrean-kampus
+# Pola terakhir yang cocok paling berlaku. Ganti @nama-github dengan akun sungguhan.
+ 
+# Bawaan: seluruh repositori diulas ketua tim
+*                    @Radhi122
+ 
+# Dokumentasi anggota: boleh diulas ketua atau penanggung jawab dokumentasi
+/docs/               @Radhi122 @Baterai
+ 
+# Berkas konfigurasi tim hanya diulas ketua
+/.github/            @Radhi122
