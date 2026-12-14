@@ -1,6 +1,5 @@
 # Layanan Antrean Kampus
 Status: profil lengkap, diperbarui mrisfadilah-debug
-Status: profil lengkap, diperbarui radhi122
 Proyek mata kuliah TI3510 Dasar-Dasar DevOps dan Otomasi
 ## Apa ini
 Aplikasi web sederhana untuk mengelola antrean layanan kampus.
